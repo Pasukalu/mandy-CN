@@ -27,6 +27,7 @@ RpfPreview/
 *.navmesh-decode.json
 
 # ---- build output and caches ----
+/target/
 /ucode.elf
 build/
 build-*/

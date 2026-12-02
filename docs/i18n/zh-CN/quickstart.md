@@ -1,5 +1,10 @@
 # Leonida — 快速上手（`zh-CN`）
 
+> [!TIP]
+> **想直接游玩当前可玩的 D3D12 运行时并下载免 Python 中文启动器 `Mandy.exe`？请直接查看根目录的 [`README_CN.md`](../../../README_CN.md)。**
+>
+> 本文下方内容对应早期静态重编译 / Vulkan 实验管线（与 commit `aa2988cc` 同步），仅作开发参考；实际游玩无需执行下方 400 GB 完整构建流程。
+
 > [!NOTE]
 > 英文文档（[`README.md`](../../../README.md)、[`CONTRIBUTING.md`](../../../CONTRIBUTING.md) 和
 > [`docs/README.md`](../../README.md)）是**权威版本**。本文只汇总稳定的安装与构建说明（与 commit `aa2988cc` 同步）。

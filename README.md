@@ -13,6 +13,7 @@
 </h4>
 
 <p align="center">
+  <a href="README_CN.md"><b>简体中文版 (README_CN)</b></a> |
   <a href="docs/i18n/README.md">Other languages</a> |
   <a href="#where-it-stands">Status</a> |
   <a href="#playing-it">Playing it</a> |
