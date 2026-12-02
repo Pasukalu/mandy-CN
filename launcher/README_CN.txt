@@ -1,7 +1,7 @@
 Mandy (Leonida) 简体中文版 使用说明
 ====================================
 
-基于上游开源项目 ProjectLeonida/mandy（提交 a917c54）制作，遵循 GPL-3.0-or-later 开源协议。
+基于上游开源项目 ProjectLeonida/mandy（提交 8091063）制作，遵循 GPL-3.0-or-later 开源协议。
 项目仓库：https://github.com/Pasukalu/mandy-CN
 
 【合规声明】

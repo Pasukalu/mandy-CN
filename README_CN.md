@@ -1,6 +1,6 @@
 # Mandy (Leonida Continued) 中文版
 
-本项目是开源项目 [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy)（基于上游提交 `a917c54`）的**简体中文启动器与汉化部署版**，遵循原项目 **GPL-3.0-or-later** 开源协议。
+本项目是开源项目 [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy)（基于上游提交 `8091063`）的**简体中文启动器与汉化部署版**，遵循原项目 **GPL-3.0-or-later** 开源协议。
 
 > [!IMPORTANT]
 > **合规声明**：本仓库及公开发行版**不包含任何游戏本体文件、代码、密钥或资源，也不包含或链接 NVIDIA 闭源 DLSS / Streamline 二进制文件**。运行需要你自有合法获取的 Xbox Series（1.0.2.1）游戏副本；NVIDIA 用户可通过内置脚本直接从 NVIDIA 官方 GitHub 下载所需组件并在本地自行编译启用 DLSS 与帧生成。
